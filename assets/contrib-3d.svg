@@ -10,8 +10,8 @@
 <rect width="1000" height="470" rx="18" fill="url(#pool)"/>
 <text x="32" y="44" font-family="'JetBrains Mono','Fira Code','SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#5EF2D6" letter-spacing="2">// COMMIT CITY</text>
 <text x="32" y="74" font-family="'JetBrains Mono','Fira Code','SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="24" font-weight="700" fill="#E6E1FF">353 contributions</text>
-<text x="32" y="98" font-family="'JetBrains Mono','Fira Code','SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#8B86B3">last 12 months · 59 active days · peak 33 on Dec 22</text>
-<text x="968" y="44" text-anchor="end" font-family="'JetBrains Mono','Fira Code','SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#8B86B3">@rishi02102017 · updated 2026-11-29</text>
+<text x="32" y="98" font-family="'JetBrains Mono','Fira Code','SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#8B86B3">last 12 months · 60 active days · peak 33 on Dec 22</text>
+<text x="968" y="44" text-anchor="end" font-family="'JetBrains Mono','Fira Code','SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#8B86B3">@rishi02102017 · updated 2026-11-30</text>
 <g>
 <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" keyTimes="0;0.5;1"/>
 <polygon points="175.6,204.5 185.1,207.0 180.0,211.5 170.5,209.0" fill="#15122b" stroke="#2a2550" stroke-width="0.6"/>
@@ -343,7 +343,7 @@
 <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.93s" dur="0.5s" fill="freeze"/><g><polygon points="790.1,384.6 799.6,387.1 799.6,351.6 790.1,349.1" fill="#338575"/><polygon points="804.7,382.6 799.6,387.1 799.6,351.6 804.7,347.1" fill="#235b51"/><polygon points="795.2,344.7 804.7,347.1 799.6,351.6 790.1,349.1" fill="#5ef2d6"/></g></g>
 <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.00s" dur="0.5s" fill="freeze"/><g><polygon points="823.5,385.2 833.0,387.7 833.0,362.4 823.5,359.9" fill="#338575"/><polygon points="838.1,383.2 833.0,387.7 833.0,362.4 838.1,357.9" fill="#235b51"/><polygon points="828.6,355.4 838.1,357.9 833.0,362.4 823.5,359.9" fill="#5ef2d6"/></g></g>
 <polygon points="674.8,381.1 684.3,383.6 679.2,388.1 669.7,385.6" fill="#15122b" stroke="#2a2550" stroke-width="0.6"/>
-<polygon points="862.0,381.3 871.5,383.8 866.4,388.3 856.9,385.8" fill="#15122b" stroke="#2a2550" stroke-width="0.6"/>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.07s" dur="0.5s" fill="freeze"/><g><polygon points="856.9,385.8 866.4,388.3 866.4,371.1 856.9,368.7" fill="#338575"/><polygon points="871.5,383.8 866.4,388.3 866.4,371.1 871.5,366.7" fill="#235b51"/><polygon points="862.0,364.2 871.5,366.7 866.4,371.1 856.9,368.7" fill="#5ef2d6"/></g></g>
 <polygon points="708.2,381.7 717.7,384.2 712.6,388.7 703.1,386.2" fill="#15122b" stroke="#2a2550" stroke-width="0.6"/>
 <polygon points="741.6,382.3 751.1,384.8 746.0,389.3 736.5,386.8" fill="#15122b" stroke="#2a2550" stroke-width="0.6"/>
 <polygon points="775.0,382.9 784.5,385.4 779.4,389.9 769.9,387.4" fill="#15122b" stroke="#2a2550" stroke-width="0.6"/>
@@ -354,6 +354,7 @@
 <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.86s" dur="0.5s" fill="freeze"/><g><polygon points="749.7,390.2 759.2,392.7 759.2,367.4 749.7,364.9" fill="#338575"/><polygon points="764.3,388.2 759.2,392.7 759.2,367.4 764.3,362.9" fill="#235b51"/><polygon points="754.8,360.4 764.3,362.9 759.2,367.4 749.7,364.9" fill="#5ef2d6"/></g></g>
 <polygon points="788.2,386.3 797.7,388.8 792.6,393.3 783.1,390.8" fill="#15122b" stroke="#2a2550" stroke-width="0.6"/>
 <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.00s" dur="0.5s" fill="freeze"/><g><polygon points="816.5,391.4 826.0,393.9 826.0,368.6 816.5,366.1" fill="#338575"/><polygon points="831.1,389.4 826.0,393.9 826.0,368.6 831.1,364.1" fill="#235b51"/><polygon points="821.6,361.6 831.1,364.1 826.0,368.6 816.5,366.1" fill="#5ef2d6"/></g></g>
+<polygon points="855.0,387.5 864.5,390.0 859.4,394.5 849.9,392.0" fill="#15122b" stroke="#2a2550" stroke-width="0.6"/>
 <polygon points="701.2,387.9 710.7,390.4 705.6,394.9 696.1,392.4" fill="#15122b" stroke="#2a2550" stroke-width="0.6"/>
 <polygon points="734.6,388.5 744.1,391.0 739.0,395.5 729.5,393.0" fill="#15122b" stroke="#2a2550" stroke-width="0.6"/>
 <polygon points="768.0,389.1 777.5,391.6 772.4,396.1 762.9,393.6" fill="#15122b" stroke="#2a2550" stroke-width="0.6"/>
@@ -378,7 +379,7 @@
 <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.97s" dur="0.5s" fill="freeze"/><g><polygon points="775.3,412.8 784.8,415.3 784.8,352.4 775.3,350.0" fill="#8c3459"/><polygon points="789.9,410.8 784.8,415.3 784.8,352.4 789.9,348.0" fill="#60243d"/><polygon points="780.4,345.5 789.9,348.0 784.8,352.4 775.3,350.0" fill="#ff5fa2"/></g></g>
 <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.04s" dur="0.5s" fill="freeze"/><g><polygon points="808.7,413.4 818.2,415.9 818.2,371.3 808.7,368.8" fill="#3d5a8b"/><polygon points="823.3,411.4 818.2,415.9 818.2,371.3 823.3,366.8" fill="#2a3e60"/><polygon points="813.8,364.4 823.3,366.8 818.2,371.3 808.7,368.8" fill="#70a5fd"/></g></g>
 <polygon points="793.6,411.7 803.1,414.2 798.0,418.7 788.5,416.2" fill="#15122b" stroke="#2a2550" stroke-width="0.6"/>
-<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.04s" dur="0.5s" fill="freeze"/><g><polygon points="801.7,419.6 811.2,422.1 811.2,391.1 801.7,388.7" fill="#338575"/><polygon points="816.3,417.6 811.2,422.1 811.2,391.1 816.3,386.7" fill="#235b51"/><polygon points="806.8,384.2 816.3,386.7 811.2,391.1 801.7,388.7" fill="#5ef2d6"/></g></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="2.04s" dur="0.5s" fill="freeze"/><g><polygon points="801.7,419.6 811.2,422.1 811.2,393.8 801.7,391.3" fill="#338575"/><polygon points="816.3,417.6 811.2,422.1 811.2,393.8 816.3,389.3" fill="#235b51"/><polygon points="806.8,386.9 816.3,389.3 811.2,393.8 801.7,391.3" fill="#5ef2d6"/></g></g>
 </g>
 <rect x="-260" y="0" width="260" height="470" fill="url(#sweep)"><animateTransform attributeName="transform" type="translate" values="0 0;1260 0" dur="6s" repeatCount="indefinite"/></rect>
 <text x="830" y="444" text-anchor="end" font-family="'JetBrains Mono','Fira Code','SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#8B86B3">less</text>
